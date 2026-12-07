@@ -1,11 +1,11 @@
 Province,Population,GDP,Employment,Average_Salary,links_en,DE_pct
-Alberta,5101050,353296800000.0,260100.00000000003,85319.938,https://etalentcanada.ca/locations/alberta,10.169690334688772
-British Columbia,5710598,313136800000.0,343600.0,80200.141,https://etalentcanada.ca/locations/british-columbia,13.434469815451985
-Manitoba,1517379,71271800000.0,59700.0,71616.906,https://etalentcanada.ca/locations/manitoba,2.3342195808570536
-New Brunswick,883522,35836700000.0,33600.0,70975.789,https://etalentcanada.ca/locations/new-brunswick,1.3137316233969347
-Newfoundland and Labrador,552462,29645200000.0,15599.999999999998,71966.109,https://etalentcanada.ca/locations/newfoundland-and-labrador,0.6099468251485768
-Nova Scotia,1103419,45644600000.0,55400.00000000001,68033.266,https://etalentcanada.ca/locations/nova-scotia,2.166093212386613
-Ontario,16262121,876619700000.0,1188300.0,83622.242,https://etalentcanada.ca/locations/ontario,46.461526431029085
-Prince Edward Island,182989,7604700000.0,6800.0,61163.734,https://etalentcanada.ca/locations/prince-edward-island,0.2658742571160463
-Québec,9067114,442865800000.0,552400.0,77187.266,https://etalentcanada.ca/locations/quebec,21.598373475132938
-Saskatchewan,1278402,80518800000.0,42100.00000000001,76916.086,https://etalentcanada.ca/locations/saskatchewan,1.6460744447919926
+Alberta,5101050,353296800000.0,243300.00000000003,85319.938,https://etalentcanada.ca/locations/alberta,9.513196480938417
+British Columbia,5710598,313136800000.0,337400.0,80200.141,https://etalentcanada.ca/locations/british-columbia,13.192570869990226
+Manitoba,1517379,71271800000.0,59400.0,71616.906,https://etalentcanada.ca/locations/manitoba,2.3225806451612905
+New Brunswick,883522,35836700000.0,34900.00000000001,70975.789,https://etalentcanada.ca/locations/new-brunswick,1.3646138807429133
+Newfoundland and Labrador,552462,29645200000.0,15800.0,71966.109,https://etalentcanada.ca/locations/newfoundland-and-labrador,0.6177908113391984
+Nova Scotia,1103419,45644600000.0,51900.00000000001,68033.266,https://etalentcanada.ca/locations/nova-scotia,2.0293255131964814
+Ontario,16262121,876619700000.0,1206700.0,83622.242,https://etalentcanada.ca/locations/ontario,47.18279569892473
+Prince Edward Island,182989,7604700000.0,7100.0,61163.734,https://etalentcanada.ca/locations/prince-edward-island,0.2776148582600195
+Québec,9067114,442865800000.0,559800.0,77187.266,https://etalentcanada.ca/locations/quebec,21.88856304985337
+Saskatchewan,1278402,80518800000.0,41200.0,76916.086,https://etalentcanada.ca/locations/saskatchewan,1.6109481915933528
